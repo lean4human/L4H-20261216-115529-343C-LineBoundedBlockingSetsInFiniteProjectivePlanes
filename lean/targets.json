@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "d6d98ffeaa24d459996c8c75718080b08490130d3d413361382bd18db38e151e",
-      "source": {
-        "revision": "4722ecf9a3c7965d91b40a29a29f2a1ab0ae4684",
-        "path": "README.md",
-        "sha256": "5f2f18fa50af9f18066ed0248fe5b15b0ecc653cde69da2d6c8a2e6c79b7665a",
-        "authors": [
-          "Paul Erdős"
-        ],
-        "locator": "Section VI, block designs, item 1, first question beginning “Is there an absolute constant”. Journal p. 35 as located by the adjacent question. Rényi retypeset edition, PDF p. 12.",
-        "prior_credit": "Paul Erdős posed the question. Erdős, Silverman and Stein proved an order-dependent logarithmic bound in 1983 for sufficiently large orders."
-      },
       "reading": {
         "en": {
           "statement": "Does there exist a single integer $C>1$ such that for every finite projective plane with point set $P$ and line set $L$, there is a set of points $S\\subseteq P$ satisfying\n$$1\\le |S\\cap\\ell|\\le C\\qquad\\text{for every }\\ell\\in L?$$",
@@ -35,7 +23,43 @@
           "title": "埃尔德什关于有限射影平面中阻塞集交点数有界的问题",
           "value": "该定式区分适用于所有平面的统一上界和随阶数增长的上界，并覆盖任意有限射影关联结构。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "An empty intersection fails and equality at either bound is accepted. The condition admits a whole line among the selected points when its size fits the bound. There is no cutoff in plane order.",
+        "correspondence": {
+          "conclusion": "There exists one natural number C greater than one. For each finite plane there is a point set S whose intersection cardinality with each line lies in the closed interval from one to C.",
+          "correspondence": "The quantifiers are existence of C, universality over the plane and its incidence data, existence of S, then universality over the line. Rounding a real upper bound up and increasing it to at least two preserves existence.",
+          "definitions": "The point type P and line type L carry an arbitrary point–line membership relation. Intersecting S with the points incident to a line and taking Set.ncard counts each selected incident point once.",
+          "hypotheses": "Both point and line types are finite. Mathlib’s ProjectivePlane supplies existence and uniqueness for joins and intersections and enforces nondegeneracy via its inherited axioms and exists_config.",
+          "reviewer": "site-review-N-pXx5WBNob41lQwLbsER9-9uBFGd6OGT5E8YYyKkgo",
+          "scope": "The scope includes all finite projective incidence planes, including non-Desarguesian planes. The next printed question quantifies over complete pairwise balanced designs with a minimum block size and has its own scope.",
+          "source_statement": "On Rényi PDF page 12, Section VI, block designs item 1 opens with Erdős’s question about an absolute constant and a blocking set in every finite plane. The two frozen languages spell out the lower and upper line bounds."
+        },
+        "dependencies": "The frozen declaration imports Mathlib. Its statement depends on the finite incidence axioms of Configuration.ProjectivePlane and finite set cardinality. Formal Conjectures 1159 supplies an independent statement comparison.",
+        "domains": "The bound is a natural number and the witnesses are sets on the point type. Any finite incidence structure can be relabelled on small finite types, with incidence and intersection counts transported by bijections.",
+        "evidence": {
+          "audit_sha256": "acdd9444c7bb98f25a07d24b9d4b08db69293c81e3f894ccab83b6acb8cf45d4",
+          "owner_pull_request": 1,
+          "proposal_sha256": "311374069bf72a2f45f6ce45a6636ef3074e9eb3b508e38c4e8f8d036da72099"
+        },
+        "nonvacuity": "The Fano plane is an allowed nondegenerate finite plane. Choosing one line as S gives intersection size three on that line and one on each other line. This is a witness for that plane with C equal to three.",
+        "preparer": "site-publication-4722ecf9a3c7965d91b40a29a29f2a1ab0ae4684",
+        "reviewer": "site-review-N-pXx5WBNob41lQwLbsER9-9uBFGd6OGT5E8YYyKkgo",
+        "source_sha256": "5f2f18fa50af9f18066ed0248fe5b15b0ecc653cde69da2d6c8a2e6c79b7665a",
+        "target_digest": "d6d98ffeaa24d459996c8c75718080b08490130d3d413361382bd18db38e151e"
+      },
+      "source": {
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section VI, block designs, item 1, first question beginning “Is there an absolute constant”. Journal p. 35 as located by the adjacent question. Rényi retypeset edition, PDF p. 12.",
+        "path": "README.md",
+        "prior_credit": "Paul Erdős posed the question. Erdős, Silverman and Stein proved an order-dependent logarithmic bound in 1983 for sufficiently large orders.",
+        "revision": "4722ecf9a3c7965d91b40a29a29f2a1ab0ae4684",
+        "sha256": "5f2f18fa50af9f18066ed0248fe5b15b0ecc653cde69da2d6c8a2e6c79b7665a"
+      },
+      "state": "ready",
+      "target_digest": "d6d98ffeaa24d459996c8c75718080b08490130d3d413361382bd18db38e151e"
     }
   }
 }

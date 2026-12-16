@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The least admitted numerical candidate is two, and upward enlargement of a working bound preserves the inequalities.",
+      "clause": "uniform-bound",
+      "conclusion": "One value of C serves every plane across the entire quantified family.",
+      "definitions": "Lean stores the upper bound as a natural number. Every integer greater than one represents the same bound in that domain.",
+      "dependencies": "This clause uses the natural number order and the position of the existential binder in the frozen declaration.",
+      "hypotheses": "The bound is required to exceed one. Any real absolute bound can be increased to a natural number at least two without losing a witness.",
+      "nonvacuity": "For a fixed finite plane one can select a line and use its cardinality. The question requires the single bound to work over planes of unbounded order.",
+      "quantifiers": "The existential quantifier for C precedes the universal quantifiers over P, L, incidence, finiteness and plane axioms.",
+      "scope_and_credit": "The phrase absolute constant in Erdős’s 1981 first question gives this uniformity. The 1983 corollary gives an order-dependent logarithmic bound.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The nondegeneracy axioms exclude empty or degenerate configurations, and Mathlib derives order greater than one.",
+      "clause": "finite-projective-plane",
+      "conclusion": "The quantified domain comprises arbitrary finite projective incidence planes and permits non-Desarguesian examples.",
+      "definitions": "Membership represents incidence. HasLines and HasPoints give joins and intersections, with uniqueness from Nondegenerate.eq_or_eq.",
+      "dependencies": "The Mathlib Configuration.lean source gives the class fields and the consequences one_lt_order and two_lt_pointCount.",
+      "hypotheses": "Both types are finite and Configuration.ProjectivePlane enforces the nondegenerate incidence axioms, including its exists_config condition.",
+      "nonvacuity": "The seven-point Fano plane provides an example with seven lines and the required joins, intersections and nondegeneracy.",
+      "quantifiers": "After C is fixed, the proposition quantifies over both types and their membership, finiteness and projective-plane instances.",
+      "scope_and_credit": "Erdős’s first question has a projective-plane domain. The adjacent question asks about complete pairwise balanced designs with a block-size hypothesis.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A full line may be selected when its size fits C. The lower bound excludes the empty set in every allowed plane.",
+      "clause": "plane-dependent-point-set",
+      "conclusion": "There is a single S per plane that must satisfy the bounds simultaneously on all its lines.",
+      "definitions": "Set P is the type of subsets of the plane’s point type, with membership determining which points are selected.",
+      "dependencies": "The witness uses Mathlib sets on P and the incidence for the plane currently quantified.",
+      "hypotheses": "The point set is a subset of the given plane and is finite because its point type is finite.",
+      "nonvacuity": "In a projective plane any line meets all others. Selecting that line yields a blocking set with a plane-dependent upper bound.",
+      "quantifiers": "The set S is chosen after the plane and before the universal choice of a line.",
+      "scope_and_credit": "The 1981 source describes a blocking set through its line intersections. The 1983 paper uses a proper-intersection condition for its property B.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero selected points on a line or more than C falsifies the condition for that witness. Exactly one or exactly C satisfies it.",
+      "clause": "every-line-intersection",
+      "conclusion": "Each line contains at least one and at most C selected points, including either endpoint.",
+      "definitions": "The set of a line’s points is the membership comprehension and Set.ncard counts the finite intersection with S.",
+      "dependencies": "This clause uses membership, set intersection, natural cardinality and the order on natural numbers.",
+      "hypotheses": "Point finiteness ensures that ncard is the ordinary finite size for each intersection.",
+      "nonvacuity": "For a chosen Fano line the selected-point counts take both the values one and three, exhibiting the linewise constraints.",
+      "quantifiers": "Every line in L is tested with the same set S and the same C. Both inequalities are required for that line.",
+      "scope_and_credit": "The Chinese and English frozen formulas both express these bounds. Green’s paragraph after Problem 68 instead studies finite-field planes with a fixed bound of one thousand.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "311374069bf72a2f45f6ce45a6636ef3074e9eb3b508e38c4e8f8d036da72099",
+  "repository": "lean4human/L4H-20261216-115529-343C-LineBoundedBlockingSetsInFiniteProjectivePlanes",
+  "reviewer_operation": "site-review-N-pXx5WBNob41lQwLbsER9-9uBFGd6OGT5E8YYyKkgo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The first question of item 1 is a yes-or-no assertion about the existence of a uniform upper bound over all finite projective planes. The frozen positive proposition exactly asks for that bound and its per-plane witness, with coverage on every line. Its negation gives, for each candidate bound greater than one, a finite plane on which every point set misses some line or exceeds the bound on a line. These directions settle the same first question. The adjacent generalisation quantifies over pairwise balanced designs satisfying a block-size cutoff.",
+  "source_digest": "5f2f18fa50af9f18066ed0248fe5b15b0ecc653cde69da2d6c8a2e6c79b7665a",
+  "target_id": "proposition"
+}
