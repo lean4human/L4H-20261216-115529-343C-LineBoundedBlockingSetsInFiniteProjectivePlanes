@@ -20,3 +20,26 @@ The portal freezes the statement below and registers the exact [Lean target](../
 ## Definitions and assumptions
 
     The plane satisfies the usual nondegenerate projective incidence axioms. Two distinct points lie on exactly one common line, and two distinct lines meet in exactly one point. The plane may be non-Desarguesian. In the formula, $\ell$ denotes its set of incident points. The same $C$ must work for all planes, and $S$ may depend on the plane.
+
+## Source attribution
+
+Authors: Paul Erdős
+
+Location: Section VI, block designs, item 1, first question beginning “Is there an absolute constant”. Journal p. 35 as located by the adjacent question. Rényi retypeset edition, PDF p. 12.
+
+Paul Erdős posed the question. Erdős, Silverman and Stein proved an order-dependent logarithmic bound in 1983 for sufficiently large orders.
+
+Previous manuscript commit: `137ed4f8be8bdbd68119c55a136fa0878be5dfdd`
+
+## 中文题名
+
+埃尔德什关于有限射影平面中阻塞集交点数有界的问题
+
+## 中文题面
+
+是否存在一个统一的整数 $C>1$，使得任意一点集为 $P$、直线集为 $L$ 的有限射影平面，都存在点集 $S\subseteq P$，满足对每条直线 $\ell\in L$ 都有
+$$1\le |S\cap\ell|\le C\;?$$
+
+## 中文假设
+
+射影平面满足通常的非退化关联公理。任意两个不同点恰在一条共同的直线上，任意两条不同直线恰交于一点。范围包括非笛沙格平面。公式中的 $\ell$ 表示该直线所含的点集。所有平面共用同一个 $C$，点集 $S$ 可以随平面选取。
