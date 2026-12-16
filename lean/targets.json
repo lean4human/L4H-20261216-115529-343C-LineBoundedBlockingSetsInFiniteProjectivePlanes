@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-115529-343C-LineBoundedBlockingSetsInFiniteProjectivePlanes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d6d98ffeaa24d459996c8c75718080b08490130d3d413361382bd18db38e151e",
+      "source": {
+        "revision": "137ed4f8be8bdbd68119c55a136fa0878be5dfdd",
+        "path": "README.md",
+        "sha256": "11a2e75ff6e5b3184310379329f736602e011cad0fa30cf57b665c8ec4b9d3bb",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section VI, block designs, item 1, first question beginning “Is there an absolute constant”. Journal p. 35 as located by the adjacent question. Rényi retypeset edition, PDF p. 12.",
+        "prior_credit": "Paul Erdős posed the question. Erdős, Silverman and Stein proved an order-dependent logarithmic bound in 1983 for sufficiently large orders."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a single integer $C>1$ such that for every finite projective plane with point set $P$ and line set $L$, there is a set of points $S\\subseteq P$ satisfying\n$$1\\le |S\\cap\\ell|\\le C\\qquad\\text{for every }\\ell\\in L?$$",
+          "title": "Erdős’s bounded blocking-set problem for finite projective planes",
+          "value": "The formal target distinguishes a plane-independent bound from bounds that grow with the order, while allowing arbitrary finite projective incidence structures."
+        },
+        "zh": {
+          "statement": "是否存在一个统一的整数 $C>1$，使得任意一点集为 $P$、直线集为 $L$ 的有限射影平面，都存在点集 $S\\subseteq P$，满足对每条直线 $\\ell\\in L$ 都有\n$$1\\le |S\\cap\\ell|\\le C\\;?$$",
+          "title": "埃尔德什关于有限射影平面中阻塞集交点数有界的问题",
+          "value": "该定式区分适用于所有平面的统一上界和随阶数增长的上界，并覆盖任意有限射影关联结构。"
+        }
+      }
+    }
+  }
 }
